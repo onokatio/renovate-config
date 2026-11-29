@@ -1,0 +1,25 @@
+{
+  "extends": [
+    "config:recommended",
+    ":configMigration",
+    ":prHourlyLimitNone",
+    "abandonments:recommended",
+    "security:openssf-scorecard",
+    "security:minimumReleaseAgeNpm",
+    "security:minimumReleaseAgePypi",
+    "security:minimumReleaseAgeCrate"
+  ],
+  "timezone": "Asia/Tokyo",
+  "labels": [
+    "dependencies"
+  ],
+  "onboarding": false,
+  "requireConfig": "optional",
+  "maxMajorIncrement": 1,
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "addLabels": [
+      "security"
+    ]
+  }
+}
